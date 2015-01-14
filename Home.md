@@ -40,6 +40,9 @@ y buscaremos el programa que queremos instalar. Una vez lo hemos seleccionado ha
 
 ![foto](http://grabilla.com/0510e-d3871a81-63cc-4c58-a01c-9141532242e2.png)
 
+El servidor comenzará a instalarse y nos preguntará en varios pasos:
+-En que idioma lo queremos
+
 
 
 
