@@ -34,7 +34,9 @@ Para comenzar a instalar el software, la seleccionaremos y pulsaremos iniciar (o
 
 ![foto](http://grabilla.com/0510e-9ae9438e-f9eb-485d-ae40-93d1d0282495.png)
 
-Acto seguido nos pedirá la ubicación desde donde queremos instalar el software, para ello, pulsaremos en el icono al lado de el desplegable ![foto](http://grabilla.com/0510e-83424329-ffd0-4826-a9dc-cb5764783221.html) y buscaremos el programa que queremos instalar.
+Acto seguido nos pedirá la ubicación desde donde queremos instalar el software, para ello, pulsaremos en el icono al lado de el desplegable 
+![foto](http://grabilla.com/0510e-83424329-ffd0-4826-a9dc-cb5764783221.png) 
+y buscaremos el programa que queremos instalar.
 
 
 
